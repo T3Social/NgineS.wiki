@@ -18,3 +18,14 @@ Here we collect Tips & Tricks and Solutions which might help you to get things d
 
 ### Profile Page - templates/profile.tpl
 * [How to hide the birth year on the profile page of a user in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-hide-the-birth-year-on-the-profile-page-of-a-user-in-Sngine)
+
+## This WIKI 
+
+### How to insert images
+1. Please create first an issue with a certain problem and here you can upload images - they get uploaded as is with no compression so it is advised to compress them first with i.e. https://tinypng.com or other available tools.
+1. Next you copy the source code to the wiki start with the one which describes the actual problem - please choose as header "Problem"
+1. Insert the solution below the header "Solution" and copy all source in here too which holds also all links to images uploaded to issues
+1. Please insert in the last line of the WIKI the link to the issue and in the Issue the Link to the Wiki Page with the solution. 
+
+Thanks
+
