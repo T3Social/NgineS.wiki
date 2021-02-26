@@ -105,3 +105,5 @@ function get_reactions() {
     return $reactions;
 }
 ```
+
+https://github.com/T3Social/Sngine-Community-Edition/issues/90
