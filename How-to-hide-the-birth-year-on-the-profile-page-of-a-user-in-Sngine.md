@@ -54,3 +54,5 @@ after - deleting the birth-year - %Y - start line: 528
 ### Solution 2: The user can choose if he like to show or hide his birth-year on his profile page
 
 Coming soon: What has to be changed to enable the user to choose if he would like to show the birthdate or not show the birthdate?
+
+https://github.com/T3Social/Sngine-Community-Edition/issues/19
