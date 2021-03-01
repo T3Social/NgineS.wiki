@@ -106,4 +106,4 @@ function get_reactions() {
 }
 ```
 
-https://github.com/T3Social/Sngine-Community-Edition/issues/90
+https://github.com/T3Social/T3Social-Community/issues/90
