@@ -739,3 +739,16 @@ Only with GPLv.3 and AGPLv.3 and LGPLv.3 theApache2.0 license is compatible
 Graphic taken from GNU.org - [License Compatibility with GNU GPLv.2 and GNU GPLv.3](http://www.gnu.org/licenses/quick-guide-gplv3.html)
 
 [A more comprehensive list of compatible licenses can be found on the GNU.org page.](http://www.gnu.org/licenses/license-list.html)
+
+Because it is using the GPL licenses also the whole combined work has to be licensed under GNU GPL. THis again means that the code can be modified, distributed, copied according to the license conditions of GNU GPL. (as I am not a lawyer you might get a clear answer from a lawyer or the FSF directly).
+https://www.gnu.org/licenses/gpl-faq.en.html#AllCompatibility
+
+Summary/Discussion about licenses
+https://github.com/T3Social/Sngine-Community-Edition/discussions/95
+
+And a link to a post about redistribution under a GPL compatible license like AGPL which makes clear that if a work is using libraries statically or dynamically linked in one combined work it has to be licensed under a GNU GPL compatible license if one or more of the linked libraries is licensed with a GNU GPL license, in our case that would be LGPLv.2.1, LGPLv.3 and GPLv.2 and later.
+https://opensource.stackexchange.com/questions/2684/monetizing-and-licensing-with-agpl-libraries
+
+GNU GPL compatible licenses are listed here:
+https://www.gnu.org/licenses/license-list.html#GPLCompatibleLicenses
+![Compatibility of Licenses - What License to choose](https://user-images.githubusercontent.com/1982011/109474397-0cee4100-7aa7-11eb-97ab-e4897eda0c60.jpg)
