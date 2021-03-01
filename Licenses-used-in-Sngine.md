@@ -734,7 +734,7 @@ This License will be used by our additions.
 In the following graphic the compatibility issue will be clearer.
 Only with GPLv.3 and AGPLv.3 and LGPLv.3 theApache2.0 license is compatible
 
-![Compatibility Graphic of GNU GPL and other licenses](http://www.gnu.org/licenses/quick-guide-gplv3-compatibility.png)
+![quick-guide-gplv3-compatibility](https://user-images.githubusercontent.com/1982011/109475146-eaa8f300-7aa7-11eb-86f3-ace27a35128d.png)
 
 Graphic taken from GNU.org - [License Compatibility with GNU GPLv.2 and GNU GPLv.3](http://www.gnu.org/licenses/quick-guide-gplv3.html)
 
