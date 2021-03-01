@@ -545,7 +545,7 @@ Copyright (c) 2012 - 2Checkout.com, Inc.
 
 
 
-## Licenses of software programs Sngine is statically linked to:
+## Licenses of software programs Sngine is linked to:
 
 ### [The 3-Clause BSD License](https://opensource.org/licenses/BSD-3-Clause)
 
