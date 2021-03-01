@@ -1,8 +1,8 @@
 # Welcome to the T3Social-Community Wiki!
 
-Here we collect Tips & Tricks and Solutions which might help you to get things done with Sngine much easier!
+Here we collect Tips & Tricks and Solutions which might help you to get things done with T3Social and Sngine much easier!
 
-## [Licenses used in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/Licenses-used-in-Sngine)
+## [Licenses used in T3Social and Sngine](https://github.com/T3Social/T3social-Community/wiki/Licenses-used-in-T3Social-and-Sngine)
 
 ## How To's
 
