@@ -120,4 +120,4 @@ More common format should be added: YYYY-MM-DD (e.g. 2011-12-31) {$smarty.now|da
 Check this for this date_format (Only for this template not the JavaScript file)
 https://www.smarty.net/docsv2/en/language.modifier.date.format.tpl
 
-https://github.com/T3Social/Sngine-Community-Edition/issues/54
+https://github.com/T3Social/T3Social-Community/issues/54
