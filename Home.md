@@ -1,4 +1,4 @@
-# Welcome to the Sngine-Community-Edition Wiki!
+# Welcome to the T3Social-Community Wiki!
 
 Here we collect Tips & Tricks and Solutions which might help you to get things done with Sngine much easier!
 
