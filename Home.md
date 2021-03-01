@@ -27,13 +27,14 @@ Here we collect Tips & Tricks and Solutions which might help you to get things d
 
 ## Other Resources
 
-### Zamblek Resources (by the author of Sngine on CodeCanyon)
+### Zamblek Resources (Zamblek = Author of Sngine on CodeCanyon)
 * [Sngine - The Ultimate PHP Social Network Platform (CodeCanyon)](https://codecanyon.net/item/sngine-the-ultimate-social-network-platform/13526001)
 * [Sngine Documentation by Zamblek](https://sngine.com/documentation/)
-* [Sngine Support by Zamblek (Author of Sngine)](https://www.zamblek.com/support/)
+* [Sngine Support by Zamblek](https://www.zamblek.com/support/)
 * [Sngine Blog by Zamblek](https://blog.sngine.com)
 * [Sngine Youtube Channel by Zamblek](https://www.youtube.com/channel/UCR-15M-ilQ6VW71snSSXaiQ)
 * [Example Installation of Sngine (not sure by whom)](https://zee-chat.com/)
+* [Sngine Facebook Group by Zamblek - Posting unfortunately not possible!](https://www.facebook.com/groups/sngine)
 
 ### Demos:
 * [Sngine Demo by Zamblek (Author on CodeCanyon)](https://demo.sngine.com)
