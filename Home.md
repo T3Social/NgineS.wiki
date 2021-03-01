@@ -2,7 +2,7 @@
 
 Here we collect Tips & Tricks and Solutions which might help you to get things done with Sngine much easier!
 
-## [Licenses used in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/Licenses-Used)
+## [Licenses used in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/Licenses-used-in-Sngine)
 
 ## How To's
 
