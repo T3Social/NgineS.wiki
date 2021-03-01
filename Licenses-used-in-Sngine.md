@@ -17,7 +17,48 @@ Code licensed under MIT. Graphics licensed under CC-BY.
  */
 ```
 
-### includes/assets/js/core/...
+### includes/assets/js/plugins/...
+* [autosize - MIT](http://www.jacklmoore.com/autosize)
+```
+/*!
+	autosize 4.0.2
+	license: MIT
+	http://www.jacklmoore.com/autosize
+*/
+```
+
+* ([bootstrap.datepicker.js - MIT](https://github.com/tempusdominus/bootstrap-3/blob/master/LICENSE)
+```
+/*!@preserve
+ * Tempus Dominus Bootstrap4 v5.39.0 (https://tempusdominus.github.io/bootstrap-4/)
+ * Copyright 2016-2020 Jonathan Peterson and contributors
+ * Licensed under MIT https://github.com/tempusdominus/bootstrap-3/blob/master/LICENSE)
+ */
+```
+
+* [bootstrap.select.js - MIT](https://github.com/snapappointments/bootstrap-select/blob/master/LICENSE)
+```
+/*!
+ * Bootstrap-select v1.13.18 (https://developer.snapappointments.com/bootstrap-select)
+ *
+ * Copyright 2012-2020 SnapAppointments, LLC
+ * Licensed under MIT (https://github.com/snapappointments/bootstrap-select/blob/master/LICENSE)
+ */
+```
+
+* [codemirror.js - MIT](https://codemirror.net/LICENSE)
+```
+// CodeMirror, copyright (c) by Marijn Haverbeke and others
+// Distributed under an MIT license: https://codemirror.net/LICENSE
+```
+
+* [easytimer.js - MIT](https://albert-gonzalez.github.io/easytimer.js/)
+```
+EasyTimer.js released under the MIT license
+```
+
+*
+
 
 ## Licenses
 ### [CC-BY](https://creativecommons.org/licenses/by/3.0/th/)
