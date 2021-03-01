@@ -2,38 +2,38 @@
 
 Here we collect Tips & Tricks and Solutions which might help you to get things done with T3Social and Sngine much easier!
 
-## [Licenses used in T3Social and Sngine](https://github.com/T3Social/T3Social-Community/wiki/Licenses-used-in-T3Social-and-Sngine)
+## [Licenses used in Sngine and T3Social](https://github.com/T3Social/T3Social-Community/wiki/Licenses-used-in-T3Social-and-Sngine)
 
 ## How To's
 
 ### General
-* [How to change the date time format in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-change-date-time-format-in-Sngine)
-* [How to change Post Feelings, Post Feeling Types and Post Reactions in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-change-Post-Feelings,-Post-Feeling-Types-and-Post-Reactions-in-Sngine)
-* [How to put a background image on an announcement with text on top in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-put-a-background-image-on-an-announcement-with-text-on-top-in-Sngine)
-* [How to add a new or edit a language in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-add-a-new-language-to-Sngine)
-* [How to install and update Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-install-and-update-Sngine)
+* [How to change the date time format in Sngine and T3Social](https://github.com/T3Social/T3Social-Community/wiki/How-to-change-date-time-format-in-Sngine)
+* [How to change Post Feelings, Post Feeling Types and Post Reactions in Sngine and T3Social](https://github.com/T3Social/T3Social-Community/wiki/How-to-change-Post-Feelings,-Post-Feeling-Types-and-Post-Reactions-in-Sngine)
+* [How to put a background image on an announcement with text on top in Sngine and T3Social](https://github.com/T3Social/T3Social-Community/wiki/How-to-put-a-background-image-on-an-announcement-with-text-on-top-in-Sngine)
+* [How to add a new or edit a language in Sngine and T3Social](https://github.com/T3Social/T3Social-Community/wiki/How-to-add-a-new-language-to-Sngine)
+* [How to install and update Sngine and T3Social](https://github.com/T3Social/T3Social-Community/wiki/How-to-install-and-update-Sngine)
 
 
 ### Blog's Page - templates/blogs.tpl
-* [How to show Blog Categories in an Option Dropdown Menu instead of a list in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-show-Blog-Categories-in-an-Option-Dropdown-Menu-instead-of-a-list-in-Sngine)
+* [How to show Blog Categories in an Option Dropdown Menu instead of a list in Sngine and T3Social](https://github.com/T3Social/T3Social-Community/wiki/How-to-show-Blog-Categories-in-an-Option-Dropdown-Menu-instead-of-a-list-in-Sngine)
 
 ### Categories Page - templates/blogs.tpl
-* [How to show Blog Categories in an Option Dropdown Menu instead of a list in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-show-Blog-Categories-in-an-Option-Dropdown-Menu-instead-of-a-list-in-Sngine)
+* [How to show Blog Categories in an Option Dropdown Menu instead of a list in Sngine and T3Social](https://github.com/T3Social/T3Social-Community/wiki/How-to-show-Blog-Categories-in-an-Option-Dropdown-Menu-instead-of-a-list-in-Sngine)
 
 
 ### Profile Page - templates/profile.tpl
-* [How to hide the birth year on the profile page of a user in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-hide-the-birth-year-on-the-profile-page-of-a-user-in-Sngine)
+* [How to hide the birth year on the profile page of a user in Sngine and T3Social](https://github.com/T3Social/T3Social-Community/wiki/How-to-hide-the-birth-year-on-the-profile-page-of-a-user-in-Sngine)
 
 
 ### Advanced Ads System 
-* [How to use the Advanced Ads System in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-use-the-Advanced-Ads-System-in-Sngine)
+* [How to use the Advanced Ads System in Sngine and T3Social](https://github.com/T3Social/T3Social-Community/wiki/How-to-use-the-Advanced-Ads-System-in-Sngine)
 
 
 
 ## Tips and Tricks
 
 ### Debugging
-* [How to enable debugging in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-enable-debugging-in-Sngine)
+* [How to enable debugging in Sngine and T3Social](https://github.com/T3Social/T3Social-Community/wiki/How-to-enable-debugging-in-Sngine)
 
 
 ## Other Resources
