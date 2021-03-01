@@ -55,4 +55,4 @@ after - deleting the birth-year - %Y - start line: 528
 
 Coming soon: What has to be changed to enable the user to choose if he would like to show the birthdate or not show the birthdate?
 
-https://github.com/T3Social/Sngine-Community-Edition/issues/19
+https://github.com/T3Social/T3Social-Community/issues/19
