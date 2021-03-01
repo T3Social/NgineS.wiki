@@ -57,7 +57,7 @@ Code licensed under MIT. Graphics licensed under CC-BY.
 EasyTimer.js released under the MIT license
 ```
 
-* jquery-ui.touch-punch
+* [jquery-ui.touch-punch - GNU GPLv.2 or MIT](https://github.com/furf/jquery-ui-touch-punch)
 ```
 /*!
  * jQuery UI Touch Punch 0.2.3
@@ -71,7 +71,7 @@ EasyTimer.js released under the MIT license
  */
 ```
 
-* [jquery-ui.triggeredAutocomplete - GPLv.2 or MIT]()
+* [jquery-ui.triggeredAutocomplete - GPLv.2 or MIT](https://github.com/Hawkers/triggeredAutocomplete)
 ```
 /********************************************************************************
 /*
@@ -114,7 +114,7 @@ EasyTimer.js released under the MIT license
  */
 ```
 
-* [jquery.geocomplete - MIT]()
+* [jquery.geocomplete.js - MIT](https://github.com/ubilabs/geocomplete)
 ```
 /**
  * jQuery Geocoding and Places Autocomplete Plugin - V 1.7.0
@@ -125,32 +125,48 @@ EasyTimer.js released under the MIT license
  */
 ```
 
-* jquery.imagedrag
+* [jquery.imagedrag.js - MIT](https://github.com/puneetkay/JQ-Image-Drag)
+```
+The MIT License (MIT)
+Copyright (c) 2013 Puneet Kalra
 ```
 
+* [jquery.inview.js - MIT](https://github.com/zuk/jquery.inview/)
+```
+Copyright (c) 2009 Remy Sharp
+Later modifications (c) 2016 by their respective authors.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-* jquery.inview
+* [jquery.treegrid.js - MIT](https://github.com/maxazan/jquery-treegrid)
+```
+The MIT License (MIT)
+Copyright (c) 2013 
 ```
 
+* [moment.js - MIT](https://github.com/moment/moment/)
+```
+//! moment.js
+//! version : 2.29.1
+//! authors : Tim Wood, Iskren Chernev, Moment.js contributors
+//! license : MIT
+//! momentjs.com
 ```
 
-* jquery.treegrid
+* [mustache.js - MIT](https://github.com/janl/mustache.js/)
+```
+The MIT License
+Copyright (c) 2009 Chris Wanstrath (Ruby)
+Copyright (c) 2010-2014 Jan Lehnardt (JavaScript)
+Copyright (c) 2010-2015 The mustache.js community
 ```
 
-```
-
-* moment
-```
-
-```
-
-* mustache
-```
-
-```
-
-* [noty - MIT](https://ned.im/noty)
+* [noty.js - MIT](https://ned.im/noty)
 ```
 /* 
   @package NOTY - Dependency-free notification library 
@@ -161,12 +177,13 @@ EasyTimer.js released under the MIT license
 */
 ```
 
-* rcrop
+* [rcrop - MIT](https://github.com/aewebsolutions/rcrop)
+```
+The MIT License (MIT)
+Copyright (c) 2016 aewebsolutions
 ```
 
-```
-
-* [readmore - MIT](http://jedfoster.github.io/Readmore.js)
+* [readmore.js - MIT](http://jedfoster.github.io/Readmore.js)
 ```
 /*!
  * @preserve
@@ -180,32 +197,31 @@ EasyTimer.js released under the MIT license
  */
 ```
 
-* recorder
+* [recorder.js - MIT](https://github.com/mattdiamond/Recorderjs)
+```
+License (MIT)
+Copyright © 2013 Matt Diamond
 ```
 
+* [slick.js - MIT](https://github.com/kenwheeler/slick/blob/master/LICENSE)
+```
+The MIT License (MIT)
+Copyright (c) 2013-2016
 ```
 
-* slick
+* [sticky-sidebar.js - MIT](https://github.com/abouolia/sticky-sidebar)
+```
+The MIT License
+Copyright (c) 2017 Ahmed Bouhuolia
 ```
 
+* [tagify.js - MIT](https://github.com/yairEO/tagify)
+```
+The MIT License
+Copyright 2019 Yair Even-Or
 ```
 
-* sticky-sidebar
-```
-
-```
-
-* [tagify - ](https://github.com/yairEO/tagify)
-```
-/**
- * Tagify (v 2.18.2)- tags input component
- * By Yair Even-Or
- * Don't sell this code. (c)
- * https://github.com/yairEO/tagify
- */
-```
-
-* [tinymce - GNU-GPLv.2.1]()
+* [tinymce.js - GNU-LGPLv.2.1]()
 ```
 /**
  * Copyright (c) Tiny Technologies, Inc. All rights reserved.
