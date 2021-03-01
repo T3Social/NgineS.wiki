@@ -37,6 +37,7 @@ Here we collect Tips & Tricks and Solutions which might help you to get things d
 * [Sngine Youtube Channel by Zamblek](https://www.youtube.com/channel/UCR-15M-ilQ6VW71snSSXaiQ)
 * [Example Installation of Sngine (not sure by whom)](https://zee-chat.com/)
 * [Sngine Facebook Group by Zamblek - Posting unfortunately not possible!](https://www.facebook.com/groups/sngine)
+* [ZamblekTech Facebook Page](https://www.facebook.com/ZamblekTech/)
 
 ### Demos:
 * [Sngine Demo by Zamblek (Author on CodeCanyon)](https://demo.sngine.com)
