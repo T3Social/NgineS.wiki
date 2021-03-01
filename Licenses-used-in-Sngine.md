@@ -1,4 +1,4 @@
-## Statically linked libraries:
+## Linked Libraries:
 
 ### includes/assets/css/...
 * [Tweemoji Awesome - MIT](https://ellekasai.github.io/twemoji-awesome/) - includes/assets/css/twemoji-awesome
