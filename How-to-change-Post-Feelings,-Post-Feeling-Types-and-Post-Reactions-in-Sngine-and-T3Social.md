@@ -106,4 +106,5 @@ function get_reactions() {
 }
 ```
 
+## Issue
 https://github.com/T3Social/T3Social-Community/issues/90
