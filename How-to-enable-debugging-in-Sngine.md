@@ -1,4 +1,4 @@
-Currently you need to edit the includes/config.inc file and enable debugging here by changing :
+To display debug messages in Frontend and Backend you need to edit the includes/config.inc file and enable debugging here by changing :
 `define("DEBUGGING", true);`  to  `define("DEBUGGING", false);`
 
 ![Screen Shot 2021-03-01 at 08 04 18](https://user-images.githubusercontent.com/1982011/109448886-ab63ad80-7a79-11eb-859b-b7e2c8ce29b0.png)
