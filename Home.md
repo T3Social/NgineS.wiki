@@ -29,14 +29,22 @@ Here we collect Tips & Tricks and Solutions which might help you to get things d
 
 ### Zamblek Resources (by the author of Sngine on CodeCanyon)
 * [Sngine - The Ultimate PHP Social Network Platform (CodeCanyon)](https://codecanyon.net/item/sngine-the-ultimate-social-network-platform/13526001)
-* [Sngine Demo by Zamblek (Author on CodeCanyon)](https://demo.sngine.com)
 * [Sngine Documentation by Zamblek](https://sngine.com/documentation/)
 * [Sngine Support by Zamblek (Author of Sngine)](https://www.zamblek.com/support/)
 * [Sngine Blog by Zamblek](https://blog.sngine.com)
 * [Sngine Youtube Channel by Zamblek](https://www.youtube.com/channel/UCR-15M-ilQ6VW71snSSXaiQ)
 * [Example Installation of Sngine (not sure by whom)](https://zee-chat.com/)
 
-
+### Demos:
+* [Sngine Demo by Zamblek (Author on CodeCanyon)](https://demo.sngine.com)
+Cited from CodeCanyon 
+> User Demo::
+> Demo Link (You can register and test it yourself) 
+>
+> Admin Demo::
+> Demo Link (Login using this username/password)
+>
+> Username: demo.admin, Password: 123456, (This account can’t do any action on the demo version)
 
 ## This WIKI 
 
