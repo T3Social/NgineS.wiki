@@ -25,6 +25,13 @@ Here we collect Tips & Tricks and Solutions which might help you to get things d
 ### Debugging
 * [How to enable debugging in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-enable-debugging-in-Sngine)
 
+## Other Resources
+
+* [Sngine - The Ultimate PHP Social Network Platform (CodeCanyon)](https://codecanyon.net/item/sngine-the-ultimate-social-network-platform/13526001)
+* [Sngine Documentation by Zamblek](https://sngine.com/documentation/)
+* [Sngine Support by Zamblek (Author of Sngine)](https://www.zamblek.com/support/)
+* [Sngine Blog by Zamblek](https://blog.sngine.com)
+
 
 ## This WIKI 
 
