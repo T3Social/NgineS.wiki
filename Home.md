@@ -20,7 +20,7 @@ Here we collect Tips & Tricks and Solutions which might help you to get things d
 * [How to hide the birth year on the profile page of a user in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-hide-the-birth-year-on-the-profile-page-of-a-user-in-Sngine)
 
 ## Debugging
-* 
+* [How to enable debugging in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-enable-debugging-in-Sngine)
 
 ## This WIKI 
 
