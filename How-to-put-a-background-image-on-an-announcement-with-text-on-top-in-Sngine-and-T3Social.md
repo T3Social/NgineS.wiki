@@ -36,4 +36,5 @@ I created a ticket to ask Zamblek about the "Insert Template" in the Announcemen
 > Zamblek Team
 > ![announcement background image 2](https://user-images.githubusercontent.com/1982011/108805125-d9587600-75d1-11eb-90c6-1af8b2afab32.jpg)
 
+## Issue
 https://github.com/T3Social/T3Social-Community/issues/91
