@@ -1,7 +1,8 @@
 # Welcome to the T3Social-Community Wiki!
 
 Here we collect Tips & Tricks and Solutions which might help you to get things done with Sngine and T3Social much easier!
-T3Social is a Community run PHP Social Network Platform currently still based on Sngine Core licensed under AGPL.
+
+T3Social is a Community run PHP Social Network Platform currently still based on Sngine Core licensed under AGPL. This Wiki is licensed under [CC-BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode).
 
 ## [Licenses used in Sngine and T3Social](https://github.com/T3Social/T3Social-Community/wiki/Licenses-used-in-T3Social-and-Sngine)
 
