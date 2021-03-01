@@ -29,6 +29,10 @@ Here we collect Tips & Tricks and Solutions which might help you to get things d
 
 ## Other Resources
 
+### Facebook Resources
+* [Sngine User Facebook Group by Niclas Ljungberg (very helpful resources)](https://www.facebook.com/groups/786267988168281/)
+* [Sngine User Facebook Group by Mavi Murat (very helpful resource)](https://www.facebook.com/groups/226281871172037/)
+
 ### Zamblek Resources (Zamblek = Author of Sngine on CodeCanyon)
 * [Sngine - The Ultimate PHP Social Network Platform (CodeCanyon)](https://codecanyon.net/item/sngine-the-ultimate-social-network-platform/13526001)
 * [Sngine Documentation by Zamblek](https://sngine.com/documentation/)
