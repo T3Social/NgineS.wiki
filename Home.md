@@ -2,7 +2,7 @@
 
 Here we collect Tips & Tricks and Solutions which might help you to get things done with T3Social and Sngine much easier!
 
-## [Licenses used in T3Social and Sngine](https://github.com/T3Social/T3social-Community/wiki/Licenses-used-in-T3Social-and-Sngine)
+## [Licenses used in T3Social and Sngine](https://github.com/T3Social/T3Social-Community/wiki/Licenses-used-in-T3Social-and-Sngine)
 
 ## How To's
 
