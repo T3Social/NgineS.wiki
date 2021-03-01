@@ -1247,3 +1247,6 @@ https://opensource.stackexchange.com/questions/2684/monetizing-and-licensing-wit
 GNU GPL compatible licenses are listed here:
 https://www.gnu.org/licenses/license-list.html#GPLCompatibleLicenses
 ![Compatibility of Licenses - What License to choose](https://user-images.githubusercontent.com/1982011/109474397-0cee4100-7aa7-11eb-97ab-e4897eda0c60.jpg)
+
+## Issue
+https://github.com/T3Social/T3Social-Community/issues/102
