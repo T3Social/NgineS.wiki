@@ -19,6 +19,9 @@ Here we collect Tips & Tricks and Solutions which might help you to get things d
 ### Profile Page - templates/profile.tpl
 * [How to hide the birth year on the profile page of a user in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-hide-the-birth-year-on-the-profile-page-of-a-user-in-Sngine)
 
+## Debugging
+* 
+
 ## This WIKI 
 
 ### How to insert images
