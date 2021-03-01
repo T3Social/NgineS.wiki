@@ -10,13 +10,16 @@ Here we collect Tips & Tricks and Solutions which might help you to get things d
 * [How to change Post Feelings, Post Feeling Types and Post Reactions in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-change-Post-Feelings,-Post-Feeling-Types-and-Post-Reactions-in-Sngine)
 * [How to put a background image on an announcement with text on top in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-put-a-background-image-on-an-announcement-with-text-on-top-in-Sngine)
 * [How to add a new or edit a language in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-add-a-new-language-to-Sngine)
-* [How to install Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-install-Sngine)
+* [How to install and update Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-install-Sngine)
+
 
 ### Blog's Page - templates/blogs.tpl
 * [How to show Blog Categories in an Option Dropdown Menu instead of a list in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-show-Blog-Categories-in-an-Option-Dropdown-Menu-instead-of-a-list-in-Sngine)
 
+
 ### Categories Page - templates/blogs.tpl
 * [How to show Blog Categories in an Option Dropdown Menu instead of a list in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-show-Blog-Categories-in-an-Option-Dropdown-Menu-instead-of-a-list-in-Sngine)
+
 
 ### Profile Page - templates/profile.tpl
 * [How to hide the birth year on the profile page of a user in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-hide-the-birth-year-on-the-profile-page-of-a-user-in-Sngine)
@@ -26,6 +29,7 @@ Here we collect Tips & Tricks and Solutions which might help you to get things d
 
 ### Debugging
 * [How to enable debugging in Sngine](https://github.com/T3Social/Sngine-Community-Edition/wiki/How-to-enable-debugging-in-Sngine)
+
 
 ## Other Resources
 
@@ -53,6 +57,7 @@ Cited from CodeCanyon
 > Demo Link (Login using this username/password)
 >
 > Username: demo.admin, Password: 123456, (This account can’t do any action on the demo version)
+
 
 ## This WIKI 
 
