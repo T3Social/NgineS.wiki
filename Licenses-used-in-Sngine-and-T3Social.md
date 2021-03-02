@@ -450,7 +450,7 @@ The PayPal PHP SDK is released under the following license:
     ...
 ```
 
-* [PHPMailer - GNU-LGPLv.3]()
+* [PHPMailer - GNU-LGPLv.2.1](https://github.com/PHPMailer/PHPMailer)
 ```
 /**
  * PHPMailer - PHP email creation and transport class.
@@ -499,7 +499,7 @@ The PayPal PHP SDK is released under the following license:
 //  Licensed under the MIT license <http://opensource.org/licenses/MIT>
 ```
 
-* [Smarty - GNU-LGPL](http://www.smarty.net/)
+* [Smarty - GNU-LGPLv.3](https://github.com/smarty-php/smarty)
 ```
 /**
  * Project:     Smarty: the PHP compiling template engine
@@ -1458,7 +1458,7 @@ This License will be used by T3Social additions to Sngine Core, Themes and Plugi
 ## License Compatibility
 
 In the following graphic the compatibility issue will be clearer.
-Only with GPLv.3 and AGPLv.3 and LGPLv.3 theApache2.0 license is compatible
+Only with GPLv.2+, GPLv.3, and AGPLv.3, and LGPLv2.1, LGPLv.3, and the Apache2.0 license is compatible
 
 ![quick-guide-gplv3-compatibility](https://user-images.githubusercontent.com/1982011/109475146-eaa8f300-7aa7-11eb-86f3-ace27a35128d.png)
 
@@ -1495,8 +1495,8 @@ and perhaps:
 * jquery.form - GNU-LGPL-2.1+,
 * tinymce.js - GNU-LGPLv.2.1,
 * HTMLPurifier - GNU-LGPLv2.1,
-* PHPMailer - GNU-LGPLv.3,
-* Smarty - GNU-LGPL,
+* PHPMailer - GNU-LGPLv.2.1,
+* Smarty - GNU-LGPLv.3+,
 
 
 On the FSF FAQ we found the following:
@@ -1506,6 +1506,13 @@ On the FSF FAQ we found the following:
 > You are allowed to sell copies of the modified program commercially, but only under the terms of the GNU GPL. Thus, for instance, you must make the source code available to the users of the program as described in the GPL, and they must be allowed to redistribute and modify it as described in the GPL.
 
 > These requirements are the condition for including the GPL-covered code you received in a program of your own.
+
+### [When is a program and its plug-ins considered a single combined program? (#GPLPlugins)](http://www.gnu.org/licenses/gpl-faq.html#GPLCommercially)
+> It depends on how the main program invokes its plug-ins. If the main program uses fork and exec to invoke plug-ins, and they establish intimate communication by sharing complex data structures, or shipping complex data structures back and forth, that can make them one single combined program. A main program that uses simple fork and exec to invoke plug-ins and does not establish intimate communication between them results in the plug-ins being a separate program.
+
+> If the main program dynamically links plug-ins, and they make function calls to each other and share data structures, we believe they form a single combined program, which must be treated as an extension of both the main program and the plug-ins. If the main program dynamically links plug-ins, but the communication between them is limited to invoking the ‘main’ function of the plug-in with some options and waiting for it to return, that is a borderline case.
+
+> Using shared memory to communicate with complex data structures is pretty much equivalent to dynamic linking.
 
 ### Gettext.php and Streams.php is used as GNU-GPLv.2+
 (to be written - coming soon)
